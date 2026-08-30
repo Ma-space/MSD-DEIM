@@ -1,0 +1,85 @@
+本项目下的视频均为加密视频，详细使用教程请看群文件中的重要文件夹内的加密视频使用文档.
+
+-------------------------------------------- 基础疑问直播回放和一些功能性文件的使用教程 <这部分没有观看顺序> --------------------------------------------
+其中基础疑问解答系列的视频可以在群文件中的群在线文档查看这期讲了什么问题。
+1. 20250402基础疑问解答直播回放链接：https://www.bilibili.com/video/BV1rXfgYWEqq/
+2. 20250416基础疑问解答直播回放链接：https://pan.baidu.com/s/1wqhXWMT-rln12BFRJwQufg?pwd=86ff
+3. featuremap脚本使用教程：https://pan.baidu.com/s/1FQGC1MDAJ2v4YSNmr2QF-A?pwd=ntmp
+4. heatmap脚本使用教程：https://pan.baidu.com/s/1vqQnfNqvWz854kW1qbhKmA?pwd=jbk6
+5. tools/inference/torch_inf.py教程链接：https://www.bilibili.com/video/BV1UwLNznEy5/
+6. 20250513基础疑问解答直播回放链接：https://pan.baidu.com/s/1ttQEr5x7ml_g3tAVr-8QVA?pwd=kkiq
+7. 20250618基础疑问解答直播回放链接：https://pan.baidu.com/s/11U2CQ4At04UVZLipr_-i2w?pwd=r9m7
+8. 20250704基础疑问解答直播回放链接：https://pan.baidu.com/s/1qxkRKP4X4xkDHYH0zhwXeQ?pwd=746s
+9. 20250910基础疑问解答直播回放链接：https://pan.baidu.com/s/1fg7nlR-DzG9lLghKDXSShQ?pwd=kae9
+10. DEIMV2移植代码说明链接：https://pan.baidu.com/s/1Wn8EbcvfY0dkfQupG1EpPA?pwd=38wx
+11. tp_fp_fn_analysis脚本使用教程：https://www.bilibili.com/video/BV17zU9BKEFr/
+12. 目标跟踪ByteTrack的使用教程链接：https://pan.baidu.com/s/1ocTMZDvFWIgzRpFv1-W1uw?pwd=56ti
+
+-------------------------------------------- 创新课题 --------------------------------------------
+1. 小目标检测网络架构专题一群课题直播回放链接：https://pan.baidu.com/s/1EakVtZK3l0KNQWJW4wy1Ew?pwd=n3ea
+2. 小目标检测网络架构专题二链接：https://pan.baidu.com/s/1ZpAgFbneWdKBySOf9cUK4w?pwd=exe8
+3. 顶会中的Partial创新思想课程链接：https://www.bilibili.com/video/BV1d3vTzDEV7/
+4. CVPR2025-MobileMamba中的Long-Range WTB-Mamba二次创新直播回放链接：https://pan.baidu.com/s/1GBNvLy_YMJGgdgn5yGKdjA?pwd=qd6c
+5. 自监督最强巨兽DINOV3在DEIM、DFine中的配置文件说明和注意点链接：https://pan.baidu.com/s/1YGxPYjfipuQOedBfUYuXig?pwd=bpr4
+6. DQ-DETR的创新系列一｜如何在自己的yml上使用DQ-DETR的思想链接：https://pan.baidu.com/s/1VHhdbd7dyeUupCq30We1iA?pwd=ds76
+7. DQ-DETR的创新系列二｜如何拆解Dynamic-Query和Counting-Guided Feature Enhancement链接：https://pan.baidu.com/s/1-EPI7HSdv52CHv6CEE89Ew?pwd=hrp6
+8. DQ-DETR的创新系列三｜DQDFineTransformer计算量太大了？怎么去分析？怎么去降？怎么去创新？链接：https://pan.baidu.com/s/1XwYwt0qyWizPxvhNhz28jQ?pwd=92jm
+9. DQ-DETR的创新系列四｜CGFE是什么？怎么去创新？链接：https://pan.baidu.com/s/1gcscZlDobTRUuSf2yV8-ug?pwd=pkag
+10. DQS-DETR的创新系列一｜如何在自己的yml上使用DQS 链接：https://pan.baidu.com/s/1vD9pTNgOYo7JXm-nuG7GDw?pwd=e2bw
+11. DQS-DETR的创新系列二｜DQS流程讲解 链接：https://pan.baidu.com/s/1Y8DEmTPYdDMe4noHD7_slA?pwd=g3zy
+12. TGRS2025-HighFrequencyDirectionInjection创新思想课程 链接：https://pan.baidu.com/s/1AszBxE_Duqy7jrhbQjdJKw?pwd=n86y
+
+-------------------------------------------- 基础教程补充版 (这部分建议理解完基础课程全部再看) --------------------------------------------
+1. 如何快速得知每个改进模块的输入输出格式相关信息 链接：https://pan.baidu.com/s/1moG5PbTzSEcFBgn14k54zQ?pwd=ai5s
+2. 这个项目内的通道数是怎么传递的？特别是backbone与encoder部分，对后续的改进很重要！ 链接：https://pan.baidu.com/s/1GuRw7_Mg9Ij7uOuwDxRjgg?pwd=tx8x
+3. 主干进阶改进方案一-给每个stage设定不同的参数 链接：https://pan.baidu.com/s/1KPtDDwuJp6P3AOx-K9nbXg?pwd=c6ci
+4. 主干进阶改进方案二-给每个stage使用不同的改进结构 链接：https://pan.baidu.com/s/1NL0jEQE9WMNRYTLDoLqKoA?pwd=aige
+5. 改进模型后参数量和计算量变得非常大怎么办？为什么会这样？怎么解决？ 链接：https://pan.baidu.com/s/1B2pwSUkVAabejb0f8SCKSA?pwd=vggs
+
+-------------------------------------------- 特殊配置文件-进阶教程(这部分必须要看完理解完基础课程全部才能看，不然百分百不看懂) <这部分没有观看顺序>  --------------------------------------------
+1. engine/extre_module/custom_nn/featurefusion/mpca.py 链接：https://pan.baidu.com/s/1VYIY5eGejSblwzwlOiIPLQ?pwd=euru
+2. 如何使用engine/extre_module/custom_nn/transformer改进HybridEncoder中的Transformer 链接：https://pan.baidu.com/s/152raa3-03xgFvVLlZdAVAQ?pwd=f9yv
+3. engine/extre_module/custom_nn/module.py的搭积木神器(万物皆可融)教程-上集 链接：https://pan.baidu.com/s/1uNMyaihQVH9K9BjAv7PcKA?pwd=776q
+3. engine/extre_module/custom_nn/module.py的搭积木神器(万物皆可融)教程-中集 链接：https://pan.baidu.com/s/16jhJzBC7ScGR970y_PPEcg?pwd=bfrp
+4. engine/extre_module/custom_nn/module.py的搭积木神器(万物皆可融)教程-下集 链接：https://pan.baidu.com/s/1wj9-L9GgiiVScMPF520r2w?pwd=aaq4
+5. engine/extre_module/custom_nn/mlp/SEFN.py 链接：https://pan.baidu.com/s/10o0aLhNGU3ngIUfjQqUlPw?pwd=rjsj
+6. engine/extre_module/custom_nn/neck/FDPN.py 链接：https://pan.baidu.com/s/1Tb_sMA3343HHM6FMagwllQ?pwd=fnpw
+7. engine/extre_module/custom_nn/module/LWGA.py 链接：https://pan.baidu.com/s/1aG7YRyTvE-1P9zlqhW31kQ?pwd=88is
+
+-------------------------------------------- Ultralytics配置文件版本教程 <即使你使用配置文件方式去跑也建议B站的基础视频和项目内的其他视频都看一下，对后面做二次创新时候的代码有帮助> --------------------------------------------
+1. 原始配置文件讲解 链接：https://www.bilibili.com/video/BV11aMBzWEhH/
+2. 怎么使用预训练权重 链接：https://www.bilibili.com/video/BV1cZMqzmEkV/
+3. Ultralytics配置文件版本的热力图和特征图脚本使用教程 链接：https://pan.baidu.com/s/1rD28YX332VNXfTtMuciBEw?pwd=k4qn
+4. 注册模块示例教程一 链接：https://pan.baidu.com/s/1CFiari4xrK3U-lsdYIFLqg?pwd=q8zt
+5. 注册模块示例教程二(Conv、attention部分) 链接：https://pan.baidu.com/s/1ot2J4KePdVc6WMu_S6VcXg?pwd=ct88
+6. 注册模块示例教程三(module、block部分) 链接：https://pan.baidu.com/s/16GlZtjy3rBSxwoblprx2FA?pwd=mhd4
+7. 注册模块示例教程四(搭积木神器(万物皆可融)部分) 链接：https://pan.baidu.com/s/1kfgyGXzeXJjO-lx-vg2_uQ?pwd=heq1
+8. 注册模块示例教程五(HyperACE) 链接：https://pan.baidu.com/s/1HDCfcA5xo8ptdvq9_vFnDw?pwd=mkuy
+9. 注册模块示例教程六(featurefusion部分) 链接：https://pan.baidu.com/s/193VvWBgSoioyr8Rn1exI8A?pwd=mtsm
+10. 自研模块FDPN在配置文件中的实现讲解 链接：https://pan.baidu.com/s/1xNBCfMPfVHf6huiEMeAExA?pwd=5xes
+11. YOLO13中的HyperACE在DEIM中的应用 链接：https://www.bilibili.com/video/BV1uHKGzEEPR/
+12. 注册模块示例教程七(transformer部分) 链接：https://pan.baidu.com/s/1wvcU-8Et9FGNGkA5WzQY8g?pwd=73f5
+13. 注册模块示例教程八(GOLD-YOLO) 链接：https://pan.baidu.com/s/1jApl2GO235DWQHeGZ-grbQ?pwd=h42v
+14. GOLO-YOLO在DEIM中的应用(包含怎么对其二次创新) 链接：https://www.bilibili.com/video/BV1yq34zwErq/
+15. HS-FPN怎么融合到DEIM？ 链接：https://pan.baidu.com/s/1X-VxBl1ECZJHw-2vgbrCkg?pwd=n8hx
+16. 怎么用module、block中的模块去改进主干网络？ 链接：https://pan.baidu.com/s/1Tin9gIcs6oF0BCVU4GPgcQ?pwd=tkra
+17. 从0搭建一个yaml！以CVPR2025-nnWNet为例. 链接：https://www.bilibili.com/video/BV1zAuczkEec/
+
+-------------------------------------------- 知识蒸馏 --------------------------------------------
+1. 知识蒸馏原理讲解 链接：https://pan.baidu.com/s/1ztytZ3Gm7LhRalBRvE9kow?pwd=3yyh
+2. 知识蒸馏使用教程 链接：https://pan.baidu.com/s/17OSHgptCPcugypL9Sko6ew?pwd=gq6t
+3. 逻辑蒸馏的讲解1-DETR检测头大白话讲解 链接：https://pan.baidu.com/s/18f7_K8yE2keFU6zc-uQ_hA?pwd=m8pg
+4. 逻辑蒸馏的讲解2-逻辑蒸馏的讲解 链接：https://pan.baidu.com/s/10DHu3KTSENJITv2944AmkA?pwd=y3zj
+5. 一些关于蒸馏的注意点(蒸馏实验前必看) 链接：https://pan.baidu.com/s/156u915GYQF9_XCc7Ed_Bwg?pwd=qep8
+6. 蒸馏中出现教师模型和配置文件一直显示不匹配的问题解决思路 链接：https://pan.baidu.com/s/1KNOxWdPGoRgbs68gXelv_w?pwd=xd2d
+
+-------------------------------------------- 模型导出(onnx,tensorrt-engine) --------------------------------------------
+1. 模型导出教程(onnx,tensorrt-engine) 链接：https://pan.baidu.com/s/1SL7juku-VC2mDZtka25qoQ?pwd=ssnk
+2. onnx,engine版本模型推理教程 链接：https://pan.baidu.com/s/1hjx5fZFlAFSMoprL1r2CSw?pwd=hy6y
+3. onnx,engine版本模型精度测试教程 链接：https://pan.baidu.com/s/1FcxE1og0JazMJV4HAeJJtQ?pwd=n31w
+
+-------------------------------------------- 实例分割 --------------------------------------------
+1. 实例分割训练使用教程一 链接：https://pan.baidu.com/s/145sbXghMVr447S3sxVja6g?pwd=ywps
+2. 实例分割训练使用教程二-Ultralytics配置文件版本教程 链接：https://pan.baidu.com/s/1vmAdBerhBnsR3J-rFolexw?pwd=xnwv
+3. 实例分割实现讲解 链接：https://pan.baidu.com/s/15C65cYsIamBkTe8H8lKZ-Q?pwd=bpd6
+4. 实例分割训练、测试过程可视化 链接：https://www.bilibili.com/video/BV1yRmuBWEZk
